@@ -13,7 +13,7 @@ source:
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 0
+  number: 1
 
 requirements:
   host:
@@ -32,7 +32,7 @@ requirements:
     - pandas
     - nexusformat <2.0.0
     - lmfit
-    - astropy
+    - astropy-base
     - pyfftw
 
 test:
