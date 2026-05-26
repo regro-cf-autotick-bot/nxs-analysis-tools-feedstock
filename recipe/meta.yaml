@@ -1,5 +1,5 @@
 {% set name = "nxs-analysis-tools" %}
-{% set version = "0.1.14" %}
+{% set version = "0.1.15" %}
 
 package:
   name: {{ name|lower }}
@@ -8,12 +8,12 @@ package:
 
 source:
   url: https://pypi.org/packages/source/n/nxs_analysis_tools/nxs_analysis_tools-{{ version }}.tar.gz
-  sha256: 12b14fa7f260e06d9a00f3580519739c15e1a6afe4bb80f51e3691c4fc00df63
+  sha256: c5929bf2000e358be0737af0280fbf35763ce1ab5964360e4a14d5e97c10f798
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
@@ -48,9 +48,7 @@ test:
 
 about:
   home: https://github.com/stevenjgomez/nxs_analysis_tools/
-  summary: 'nxs-analysis-tools provides a suite of tools for performing 
-    slices (2D), cuts (1D), and transformations (e.g., symmetrization, 
-    interpolation, delta-PDF) on NeXus format (.nxs) scattering data.'
+  summary: 'nxs-analysis-tools provides a suite of tools for performing slices (2D), cuts (1D), and transformations (e.g., symmetrization, interpolation, delta-PDF) on NeXus format (.nxs) scattering data.'
   description: |
     nxs-analysis-tools is a toolkit for managing and analyzing single crystal 
     scattering datasets that have already been processed and stored in the NeXus 
